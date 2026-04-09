@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout file for the watch face.
+    Note: This watch face uses custom drawing in onUpdate() rather than 
+    XML layouts for more control over the AMOLED display optimization.
+-->
+<layout id="WatchFace">
+</layout>
+

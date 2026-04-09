@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/pankajkoti/OSS/venu2-watchface/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="1" lineNum="6" parent="globals/VenuWatchFaceApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="2" lineNum="29" parent="globals" pc="268435472" symbol="getApp"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="2" lineNum="30" parent="globals" pc="268435482" symbol="getApp"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/bin/gen/006-B3703-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="4" lineNum="14" parent="globals/VenuWatchFaceView" pc="268435513" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="5" lineNum="24" parent="globals/VenuWatchFaceApp" pc="268435525" symbol="onStart"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="6" lineNum="15" parent="globals/VenuWatchFaceApp" pc="268435528" symbol="getInitialView"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="6" lineNum="16" parent="globals/VenuWatchFaceApp" pc="268435530" symbol="getInitialView"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="7" lineNum="9" parent="globals/VenuWatchFaceApp" pc="268435556" symbol="initialize"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="7" lineNum="10" parent="globals/VenuWatchFaceApp" pc="268435558" symbol="initialize"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceApp.mc" id="8" lineNum="20" parent="globals/VenuWatchFaceApp" pc="268435571" symbol="onStop"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="367" parent="globals/VenuWatchFaceView" pc="268435574" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="368" parent="globals/VenuWatchFaceView" pc="268435577" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="369" parent="globals/VenuWatchFaceView" pc="268435591" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="370" parent="globals/VenuWatchFaceView" pc="268435597" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="372" parent="globals/VenuWatchFaceView" pc="268435604" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="374" parent="globals/VenuWatchFaceView" pc="268435618" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="375" parent="globals/VenuWatchFaceView" pc="268435640" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="376" parent="globals/VenuWatchFaceView" pc="268435662" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="9" lineNum="378" parent="globals/VenuWatchFaceView" pc="268435742" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="508" parent="globals/VenuWatchFaceView" pc="268435766" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="512" parent="globals/VenuWatchFaceView" pc="268435769" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="514" parent="globals/VenuWatchFaceView" pc="268435799" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="515" parent="globals/VenuWatchFaceView" pc="268435834" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="516" parent="globals/VenuWatchFaceView" pc="268435840" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="518" parent="globals/VenuWatchFaceView" pc="268435850" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="519" parent="globals/VenuWatchFaceView" pc="268435856" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="520" parent="globals/VenuWatchFaceView" pc="268435878" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="521" parent="globals/VenuWatchFaceView" pc="268435887" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="522" parent="globals/VenuWatchFaceView" pc="268435893" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="524" parent="globals/VenuWatchFaceView" pc="268435903" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="525" parent="globals/VenuWatchFaceView" pc="268435918" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="529" parent="globals/VenuWatchFaceView" pc="268435938" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="533" parent="globals/VenuWatchFaceView" pc="268435963" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="10" lineNum="536" parent="globals/VenuWatchFaceView" pc="268435979" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="66" parent="globals/VenuWatchFaceView" pc="268435985" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="67" parent="globals/VenuWatchFaceView" pc="268435988" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="68" parent="globals/VenuWatchFaceView" pc="268436000" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="69" parent="globals/VenuWatchFaceView" pc="268436008" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="70" parent="globals/VenuWatchFaceView" pc="268436016" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="73" parent="globals/VenuWatchFaceView" pc="268436023" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="74" parent="globals/VenuWatchFaceView" pc="268436035" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="75" parent="globals/VenuWatchFaceView" pc="268436045" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="76" parent="globals/VenuWatchFaceView" pc="268436068" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="77" parent="globals/VenuWatchFaceView" pc="268436076" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="78" parent="globals/VenuWatchFaceView" pc="268436086" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="79" parent="globals/VenuWatchFaceView" pc="268436093" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="84" parent="globals/VenuWatchFaceView" pc="268436103" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="90" parent="globals/VenuWatchFaceView" pc="268436160" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="91" parent="globals/VenuWatchFaceView" pc="268436177" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="100" parent="globals/VenuWatchFaceView" pc="268436206" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="101" parent="globals/VenuWatchFaceView" pc="268436224" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="11" lineNum="102" parent="globals/VenuWatchFaceView" pc="268436241" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="289" parent="globals/VenuWatchFaceView" pc="268436276" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="290" parent="globals/VenuWatchFaceView" pc="268436279" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="291" parent="globals/VenuWatchFaceView" pc="268436293" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="292" parent="globals/VenuWatchFaceView" pc="268436299" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="294" parent="globals/VenuWatchFaceView" pc="268436306" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="296" parent="globals/VenuWatchFaceView" pc="268436320" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="297" parent="globals/VenuWatchFaceView" pc="268436344" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="298" parent="globals/VenuWatchFaceView" pc="268436368" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="299" parent="globals/VenuWatchFaceView" pc="268436389" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="12" lineNum="301" parent="globals/VenuWatchFaceView" pc="268436413" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="489" parent="globals/VenuWatchFaceView" pc="268436437" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="491" parent="globals/VenuWatchFaceView" pc="268436440" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="492" parent="globals/VenuWatchFaceView" pc="268436470" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="493" parent="globals/VenuWatchFaceView" pc="268436504" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="494" parent="globals/VenuWatchFaceView" pc="268436510" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="495" parent="globals/VenuWatchFaceView" pc="268436520" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="496" parent="globals/VenuWatchFaceView" pc="268436548" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="500" parent="globals/VenuWatchFaceView" pc="268436586" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="13" lineNum="503" parent="globals/VenuWatchFaceView" pc="268436602" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="401" parent="globals/VenuWatchFaceView" pc="268436608" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="404" parent="globals/VenuWatchFaceView" pc="268436611" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="405" parent="globals/VenuWatchFaceView" pc="268436626" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="406" parent="globals/VenuWatchFaceView" pc="268436638" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="407" parent="globals/VenuWatchFaceView" pc="268436666" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="412" parent="globals/VenuWatchFaceView" pc="268436689" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="413" parent="globals/VenuWatchFaceView" pc="268436719" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="414" parent="globals/VenuWatchFaceView" pc="268436753" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="415" parent="globals/VenuWatchFaceView" pc="268436759" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="416" parent="globals/VenuWatchFaceView" pc="268436769" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="417" parent="globals/VenuWatchFaceView" pc="268436823" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="421" parent="globals/VenuWatchFaceView" pc="268436855" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="14" lineNum="425" parent="globals/VenuWatchFaceView" pc="268436871" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="541" parent="globals/VenuWatchFaceView" pc="268436877" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="543" parent="globals/VenuWatchFaceView" pc="268436880" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="544" parent="globals/VenuWatchFaceView" pc="268436892" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="546" parent="globals/VenuWatchFaceView" pc="268436898" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="547" parent="globals/VenuWatchFaceView" pc="268436907" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="548" parent="globals/VenuWatchFaceView" pc="268436913" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="550" parent="globals/VenuWatchFaceView" pc="268436916" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="551" parent="globals/VenuWatchFaceView" pc="268436938" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="553" parent="globals/VenuWatchFaceView" pc="268436953" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="554" parent="globals/VenuWatchFaceView" pc="268436975" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="556" parent="globals/VenuWatchFaceView" pc="268436990" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="559" parent="globals/VenuWatchFaceView" pc="268437019" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="15" lineNum="562" parent="globals/VenuWatchFaceView" pc="268437035" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="16" lineNum="479" parent="globals/VenuWatchFaceView" pc="268437041" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="16" lineNum="480" parent="globals/VenuWatchFaceView" pc="268437044" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="16" lineNum="481" parent="globals/VenuWatchFaceView" pc="268437056" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="16" lineNum="482" parent="globals/VenuWatchFaceView" pc="268437084" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="16" lineNum="484" parent="globals/VenuWatchFaceView" pc="268437101" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="430" parent="globals/VenuWatchFaceView" pc="268437107" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="431" parent="globals/VenuWatchFaceView" pc="268437110" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="432" parent="globals/VenuWatchFaceView" pc="268437122" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="433" parent="globals/VenuWatchFaceView" pc="268437139" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="434" parent="globals/VenuWatchFaceView" pc="268437148" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="435" parent="globals/VenuWatchFaceView" pc="268437157" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="437" parent="globals/VenuWatchFaceView" pc="268437188" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="17" lineNum="439" parent="globals/VenuWatchFaceView" pc="268437199" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="256" parent="globals/VenuWatchFaceView" pc="268437205" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="257" parent="globals/VenuWatchFaceView" pc="268437208" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="258" parent="globals/VenuWatchFaceView" pc="268437222" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="259" parent="globals/VenuWatchFaceView" pc="268437228" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="261" parent="globals/VenuWatchFaceView" pc="268437235" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="263" parent="globals/VenuWatchFaceView" pc="268437249" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="274" parent="globals/VenuWatchFaceView" pc="268437441" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="275" parent="globals/VenuWatchFaceView" pc="268437458" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="284" parent="globals/VenuWatchFaceView" pc="268437604" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="18" lineNum="285" parent="globals/VenuWatchFaceView" pc="268437618" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="305" parent="globals/VenuWatchFaceView" pc="268437642" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="306" parent="globals/VenuWatchFaceView" pc="268437645" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="307" parent="globals/VenuWatchFaceView" pc="268437659" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="308" parent="globals/VenuWatchFaceView" pc="268437665" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="310" parent="globals/VenuWatchFaceView" pc="268437672" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="312" parent="globals/VenuWatchFaceView" pc="268437686" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="314" parent="globals/VenuWatchFaceView" pc="268437705" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="315" parent="globals/VenuWatchFaceView" pc="268437717" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="317" parent="globals/VenuWatchFaceView" pc="268437744" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="318" parent="globals/VenuWatchFaceView" pc="268437774" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="320" parent="globals/VenuWatchFaceView" pc="268437804" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="321" parent="globals/VenuWatchFaceView" pc="268437834" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="322" parent="globals/VenuWatchFaceView" pc="268437864" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="19" lineNum="324" parent="globals/VenuWatchFaceView" pc="268437876" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="445" parent="globals/VenuWatchFaceView" pc="268437900" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="446" parent="globals/VenuWatchFaceView" pc="268437903" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="447" parent="globals/VenuWatchFaceView" pc="268437915" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="449" parent="globals/VenuWatchFaceView" pc="268437921" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="450" parent="globals/VenuWatchFaceView" pc="268437944" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="451" parent="globals/VenuWatchFaceView" pc="268437953" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="452" parent="globals/VenuWatchFaceView" pc="268437962" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="453" parent="globals/VenuWatchFaceView" pc="268437975" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="457" parent="globals/VenuWatchFaceView" pc="268438000" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="458" parent="globals/VenuWatchFaceView" pc="268438023" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="459" parent="globals/VenuWatchFaceView" pc="268438038" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="460" parent="globals/VenuWatchFaceView" pc="268438046" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="461" parent="globals/VenuWatchFaceView" pc="268438057" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="20" lineNum="464" parent="globals/VenuWatchFaceView" pc="268438085" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="21" lineNum="571" parent="globals/VenuWatchFaceView" pc="268438091" symbol="onExitSleep"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="21" lineNum="572" parent="globals/VenuWatchFaceView" pc="268438093" symbol="onExitSleep"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="349" parent="globals/VenuWatchFaceView" pc="268438105" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="350" parent="globals/VenuWatchFaceView" pc="268438108" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="351" parent="globals/VenuWatchFaceView" pc="268438122" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="352" parent="globals/VenuWatchFaceView" pc="268438128" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="354" parent="globals/VenuWatchFaceView" pc="268438135" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="356" parent="globals/VenuWatchFaceView" pc="268438149" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="357" parent="globals/VenuWatchFaceView" pc="268438168" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="358" parent="globals/VenuWatchFaceView" pc="268438248" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="359" parent="globals/VenuWatchFaceView" pc="268438261" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="362" parent="globals/VenuWatchFaceView" pc="268438280" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="22" lineNum="363" parent="globals/VenuWatchFaceView" pc="268438294" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="382" parent="globals/VenuWatchFaceView" pc="268438318" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="383" parent="globals/VenuWatchFaceView" pc="268438321" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="384" parent="globals/VenuWatchFaceView" pc="268438335" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="385" parent="globals/VenuWatchFaceView" pc="268438341" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="387" parent="globals/VenuWatchFaceView" pc="268438348" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="389" parent="globals/VenuWatchFaceView" pc="268438362" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="390" parent="globals/VenuWatchFaceView" pc="268438374" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="391" parent="globals/VenuWatchFaceView" pc="268438404" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="392" parent="globals/VenuWatchFaceView" pc="268438431" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="393" parent="globals/VenuWatchFaceView" pc="268438458" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="394" parent="globals/VenuWatchFaceView" pc="268438488" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="23" lineNum="396" parent="globals/VenuWatchFaceView" pc="268438500" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="24" lineNum="43" parent="globals/VenuWatchFaceView" pc="268438524" symbol="onLayout"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="24" lineNum="44" parent="globals/VenuWatchFaceView" pc="268438526" symbol="onLayout"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="24" lineNum="45" parent="globals/VenuWatchFaceView" pc="268438540" symbol="onLayout"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="24" lineNum="46" parent="globals/VenuWatchFaceView" pc="268438554" symbol="onLayout"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="24" lineNum="47" parent="globals/VenuWatchFaceView" pc="268438569" symbol="onLayout"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="240" parent="globals/VenuWatchFaceView" pc="268438585" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="241" parent="globals/VenuWatchFaceView" pc="268438588" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="242" parent="globals/VenuWatchFaceView" pc="268438602" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="243" parent="globals/VenuWatchFaceView" pc="268438608" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="245" parent="globals/VenuWatchFaceView" pc="268438615" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="247" parent="globals/VenuWatchFaceView" pc="268438629" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="248" parent="globals/VenuWatchFaceView" pc="268438650" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="249" parent="globals/VenuWatchFaceView" pc="268438672" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="250" parent="globals/VenuWatchFaceView" pc="268438694" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="25" lineNum="252" parent="globals/VenuWatchFaceView" pc="268438716" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="199" parent="globals/VenuWatchFaceView" pc="268438740" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="201" parent="globals/VenuWatchFaceView" pc="268438743" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="207" parent="globals/VenuWatchFaceView" pc="268438756" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="210" parent="globals/VenuWatchFaceView" pc="268438785" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="213" parent="globals/VenuWatchFaceView" pc="268438813" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="216" parent="globals/VenuWatchFaceView" pc="268438843" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="219" parent="globals/VenuWatchFaceView" pc="268438872" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="222" parent="globals/VenuWatchFaceView" pc="268438900" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="225" parent="globals/VenuWatchFaceView" pc="268438929" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="26" lineNum="228" parent="globals/VenuWatchFaceView" pc="268438958" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="154" parent="globals/VenuWatchFaceView" pc="268438993" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="155" parent="globals/VenuWatchFaceView" pc="268438996" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="156" parent="globals/VenuWatchFaceView" pc="268439008" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="159" parent="globals/VenuWatchFaceView" pc="268439022" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="160" parent="globals/VenuWatchFaceView" pc="268439028" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="161" parent="globals/VenuWatchFaceView" pc="268439036" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="162" parent="globals/VenuWatchFaceView" pc="268439046" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="163" parent="globals/VenuWatchFaceView" pc="268439054" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="167" parent="globals/VenuWatchFaceView" pc="268439064" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="168" parent="globals/VenuWatchFaceView" pc="268439074" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="169" parent="globals/VenuWatchFaceView" pc="268439084" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="170" parent="globals/VenuWatchFaceView" pc="268439088" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="173" parent="globals/VenuWatchFaceView" pc="268439092" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="174" parent="globals/VenuWatchFaceView" pc="268439106" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="175" parent="globals/VenuWatchFaceView" pc="268439118" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="176" parent="globals/VenuWatchFaceView" pc="268439136" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="179" parent="globals/VenuWatchFaceView" pc="268439148" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="182" parent="globals/VenuWatchFaceView" pc="268439172" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="183" parent="globals/VenuWatchFaceView" pc="268439191" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="184" parent="globals/VenuWatchFaceView" pc="268439198" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="27" lineNum="188" parent="globals/VenuWatchFaceView" pc="268439228" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="28" lineNum="232" parent="globals/VenuWatchFaceView" pc="268439272" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="28" lineNum="233" parent="globals/VenuWatchFaceView" pc="268439275" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="28" lineNum="234" parent="globals/VenuWatchFaceView" pc="268439291" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="28" lineNum="235" parent="globals/VenuWatchFaceView" pc="268439322" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="28" lineNum="236" parent="globals/VenuWatchFaceView" pc="268439353" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="328" parent="globals/VenuWatchFaceView" pc="268439368" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="329" parent="globals/VenuWatchFaceView" pc="268439371" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="330" parent="globals/VenuWatchFaceView" pc="268439385" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="331" parent="globals/VenuWatchFaceView" pc="268439391" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="333" parent="globals/VenuWatchFaceView" pc="268439398" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="335" parent="globals/VenuWatchFaceView" pc="268439412" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="29" lineNum="345" parent="globals/VenuWatchFaceView" pc="268439587" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="30" lineNum="469" parent="globals/VenuWatchFaceView" pc="268439611" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="30" lineNum="470" parent="globals/VenuWatchFaceView" pc="268439614" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="30" lineNum="471" parent="globals/VenuWatchFaceView" pc="268439626" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="30" lineNum="472" parent="globals/VenuWatchFaceView" pc="268439643" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="30" lineNum="474" parent="globals/VenuWatchFaceView" pc="268439660" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="31" lineNum="566" parent="globals/VenuWatchFaceView" pc="268439666" symbol="onEnterSleep"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="31" lineNum="567" parent="globals/VenuWatchFaceView" pc="268439668" symbol="onEnterSleep"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="32" lineNum="37" parent="globals/VenuWatchFaceView" pc="268439680" symbol="initialize"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="32" lineNum="38" parent="globals/VenuWatchFaceView" pc="268439682" symbol="initialize"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="52" parent="globals/VenuWatchFaceView" pc="268439695" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="54" parent="globals/VenuWatchFaceView" pc="268439697" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="55" parent="globals/VenuWatchFaceView" pc="268439709" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="58" parent="globals/VenuWatchFaceView" pc="268439717" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="59" parent="globals/VenuWatchFaceView" pc="268439728" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="60" parent="globals/VenuWatchFaceView" pc="268439739" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="33" lineNum="61" parent="globals/VenuWatchFaceView" pc="268439750" symbol="onUpdate"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="114" parent="globals/VenuWatchFaceView" pc="268439762" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="115" parent="globals/VenuWatchFaceView" pc="268439765" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="116" parent="globals/VenuWatchFaceView" pc="268439777" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="119" parent="globals/VenuWatchFaceView" pc="268439794" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="120" parent="globals/VenuWatchFaceView" pc="268439801" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="122" parent="globals/VenuWatchFaceView" pc="268439808" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="123" parent="globals/VenuWatchFaceView" pc="268439819" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="124" parent="globals/VenuWatchFaceView" pc="268439834" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="126" parent="globals/VenuWatchFaceView" pc="268439840" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="128" parent="globals/VenuWatchFaceView" pc="268439847" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="129" parent="globals/VenuWatchFaceView" pc="268439858" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="130" parent="globals/VenuWatchFaceView" pc="268439873" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="132" parent="globals/VenuWatchFaceView" pc="268439879" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="135" parent="globals/VenuWatchFaceView" pc="268439886" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="142" parent="globals/VenuWatchFaceView" pc="268439928" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/source/VenuWatchFaceView.mc" id="34" lineNum="143" parent="globals/VenuWatchFaceView" pc="268439945" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/bin/gen/006-B3703-00/source/Rez.mcgen" id="35" lineNum="13" parent="globals/Rez/Layouts" pc="268439974" symbol="WatchFace"/>
+        <entry filename="/Users/pankajkoti/OSS/venu2-watchface/bin/gen/006-B3703-00/source/Rez.mcgen" id="35" lineNum="14" parent="globals/Rez/Layouts" pc="268439984" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388728" method="true" symbol="getActivityInfo"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="31" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;"/>
+        <entry id="19" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;"/>
+        <entry id="8389702" method="true" symbol="getHeartRateHistory"/>
+        <entry field="true" id="10" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;_centerY&gt;"/>
+        <entry field="true" id="9" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;_centerX&gt;"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="11" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;_screenHeight&gt;"/>
+        <entry id="8388647" module="true" symbol="UserProfile"/>
+        <entry id="8391839" method="true" symbol="getBodyBatteryHistory"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="20" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;"/>
+        <entry field="true" id="12" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;_screenWidth&gt;"/>
+        <entry field="true" id="35" symbol="AppName"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry field="true" id="8389807" symbol="data"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="6" object="true" symbol="VenuWatchFaceApp"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="26" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="8389868" symbol="vigorous"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="27" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="25" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="28" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry id="30" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;"/>
+        <entry id="14" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8389809" symbol="order"/>
+        <entry id="7" object="true" symbol="VenuWatchFaceView"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="8389867" symbol="moderate"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="29" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="24" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;"/>
+        <entry id="17" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;"/>
+        <entry field="true" id="34" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8391847" method="true" symbol="getStressHistory"/>
+        <entry id="23" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="8388960" symbol="heartRate"/>
+        <entry field="true" id="8389872" symbol="floorsClimbed"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="33" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="16" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;"/>
+        <entry id="8389808" symbol="period"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="15" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;"/>
+        <entry field="true" id="8388747" symbol="currentHeartRate"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="8389781" module="true" symbol="SensorHistory"/>
+        <entry id="8" module="true" symbol="Layouts"/>
+        <entry id="21" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;"/>
+        <entry id="13" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;"/>
+        <entry id="18" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;"/>
+        <entry id="22" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="32" method="true" symbol="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435765" name="dc" stackId="1" startPc="268435574"/>
+        <entry arg="true" endPc="268435765" name="angleDeg" stackId="2" startPc="268435574"/>
+        <entry arg="true" endPc="268435765" name="radius" stackId="3" startPc="268435574"/>
+        <entry arg="true" endPc="268435765" name="value" stackId="4" startPc="268435574"/>
+        <entry arg="true" endPc="268435765" name="color" stackId="5" startPc="268435574"/>
+        <entry endPc="268435764" name="pos" stackId="6" startPc="268435577"/>
+        <entry endPc="268435764" name="x" stackId="7" startPc="268435577"/>
+        <entry endPc="268435764" name="y" stackId="8" startPc="268435577"/>
+        <entry endPc="268435953" name="stressIterator" stackId="1" startPc="268435799"/>
+        <entry endPc="268435950" name="sample" stackId="2" startPc="268435840"/>
+        <entry endPc="268435934" name="stressVal" stackId="3" startPc="268435878"/>
+        <entry endPc="268435931" name="val" stackId="4" startPc="268435893"/>
+        <entry endPc="268435973" name="ex" stackId="5" startPc="268435963"/>
+        <entry arg="true" endPc="268436275" name="dc" stackId="1" startPc="268435985"/>
+        <entry endPc="268436274" name="clockTime" stackId="2" startPc="268435988"/>
+        <entry endPc="268436274" name="hours" stackId="3" startPc="268435988"/>
+        <entry endPc="268436274" name="minutes" stackId="4" startPc="268435988"/>
+        <entry endPc="268436274" name="amPm" stackId="5" startPc="268435988"/>
+        <entry endPc="268436274" name="settings" stackId="6" startPc="268435988"/>
+        <entry endPc="268436274" name="timeString" stackId="7" startPc="268435988"/>
+        <entry arg="true" endPc="268436436" name="dc" stackId="1" startPc="268436276"/>
+        <entry arg="true" endPc="268436436" name="angleDeg" stackId="2" startPc="268436276"/>
+        <entry arg="true" endPc="268436436" name="radius" stackId="3" startPc="268436276"/>
+        <entry arg="true" endPc="268436436" name="value" stackId="4" startPc="268436276"/>
+        <entry arg="true" endPc="268436436" name="color" stackId="5" startPc="268436276"/>
+        <entry endPc="268436435" name="pos" stackId="6" startPc="268436279"/>
+        <entry endPc="268436435" name="x" stackId="7" startPc="268436279"/>
+        <entry endPc="268436435" name="y" stackId="8" startPc="268436279"/>
+        <entry endPc="268436576" name="bbIterator" stackId="1" startPc="268436470"/>
+        <entry endPc="268436573" name="sample" stackId="2" startPc="268436510"/>
+        <entry endPc="268436596" name="ex" stackId="3" startPc="268436586"/>
+        <entry endPc="268436685" name="activityInfo" stackId="1" startPc="268436626"/>
+        <entry endPc="268436845" name="hrIterator" stackId="2" startPc="268436719"/>
+        <entry endPc="268436842" name="sample" stackId="3" startPc="268436759"/>
+        <entry endPc="268436865" name="ex" stackId="4" startPc="268436855"/>
+        <entry endPc="268437012" name="info" stackId="1" startPc="268436880"/>
+        <entry endPc="268437009" name="activeMinutes" stackId="2" startPc="268436898"/>
+        <entry endPc="268437006" name="total" stackId="3" startPc="268436913"/>
+        <entry endPc="268437029" name="ex" stackId="4" startPc="268437019"/>
+        <entry endPc="268437106" name="info" stackId="1" startPc="268437044"/>
+        <entry endPc="268437204" name="info" stackId="1" startPc="268437110"/>
+        <entry endPc="268437195" name="steps" stackId="2" startPc="268437139"/>
+        <entry arg="true" endPc="268437641" name="dc" stackId="1" startPc="268437205"/>
+        <entry arg="true" endPc="268437641" name="angleDeg" stackId="2" startPc="268437205"/>
+        <entry arg="true" endPc="268437641" name="radius" stackId="3" startPc="268437205"/>
+        <entry arg="true" endPc="268437641" name="value" stackId="4" startPc="268437205"/>
+        <entry arg="true" endPc="268437641" name="color" stackId="5" startPc="268437205"/>
+        <entry endPc="268437640" name="pos" stackId="6" startPc="268437208"/>
+        <entry endPc="268437640" name="x" stackId="7" startPc="268437208"/>
+        <entry endPc="268437640" name="y" stackId="8" startPc="268437208"/>
+        <entry arg="true" endPc="268437899" name="dc" stackId="1" startPc="268437642"/>
+        <entry arg="true" endPc="268437899" name="angleDeg" stackId="2" startPc="268437642"/>
+        <entry arg="true" endPc="268437899" name="radius" stackId="3" startPc="268437642"/>
+        <entry arg="true" endPc="268437899" name="value" stackId="4" startPc="268437642"/>
+        <entry arg="true" endPc="268437899" name="color" stackId="5" startPc="268437642"/>
+        <entry endPc="268437898" name="pos" stackId="6" startPc="268437645"/>
+        <entry endPc="268437898" name="x" stackId="7" startPc="268437645"/>
+        <entry endPc="268437898" name="y" stackId="8" startPc="268437645"/>
+        <entry endPc="268438090" name="info" stackId="1" startPc="268437903"/>
+        <entry endPc="268437996" name="distanceCm" stackId="2" startPc="268437944"/>
+        <entry endPc="268437996" name="km" stackId="3" startPc="268437944"/>
+        <entry endPc="268437996" name="decimalPart" stackId="4" startPc="268437944"/>
+        <entry endPc="268438078" name="meters" stackId="5" startPc="268438023"/>
+        <entry endPc="268438078" name="km" stackId="6" startPc="268438023"/>
+        <entry endPc="268438078" name="decimalPart" stackId="7" startPc="268438023"/>
+        <entry arg="true" endPc="268438317" name="dc" stackId="1" startPc="268438105"/>
+        <entry arg="true" endPc="268438317" name="angleDeg" stackId="2" startPc="268438105"/>
+        <entry arg="true" endPc="268438317" name="radius" stackId="3" startPc="268438105"/>
+        <entry arg="true" endPc="268438317" name="value" stackId="4" startPc="268438105"/>
+        <entry arg="true" endPc="268438317" name="color" stackId="5" startPc="268438105"/>
+        <entry endPc="268438316" name="pos" stackId="6" startPc="268438108"/>
+        <entry endPc="268438316" name="x" stackId="7" startPc="268438108"/>
+        <entry endPc="268438316" name="y" stackId="8" startPc="268438108"/>
+        <entry arg="true" endPc="268438523" name="dc" stackId="1" startPc="268438318"/>
+        <entry arg="true" endPc="268438523" name="angleDeg" stackId="2" startPc="268438318"/>
+        <entry arg="true" endPc="268438523" name="radius" stackId="3" startPc="268438318"/>
+        <entry arg="true" endPc="268438523" name="value" stackId="4" startPc="268438318"/>
+        <entry arg="true" endPc="268438523" name="color" stackId="5" startPc="268438318"/>
+        <entry endPc="268438522" name="pos" stackId="6" startPc="268438321"/>
+        <entry endPc="268438522" name="x" stackId="7" startPc="268438321"/>
+        <entry endPc="268438522" name="y" stackId="8" startPc="268438321"/>
+        <entry arg="true" endPc="268438584" name="dc" stackId="1" startPc="268438524"/>
+        <entry arg="true" endPc="268438739" name="dc" stackId="1" startPc="268438585"/>
+        <entry arg="true" endPc="268438739" name="angleDeg" stackId="2" startPc="268438585"/>
+        <entry arg="true" endPc="268438739" name="radius" stackId="3" startPc="268438585"/>
+        <entry arg="true" endPc="268438739" name="value" stackId="4" startPc="268438585"/>
+        <entry arg="true" endPc="268438739" name="color" stackId="5" startPc="268438585"/>
+        <entry endPc="268438738" name="pos" stackId="6" startPc="268438588"/>
+        <entry endPc="268438738" name="x" stackId="7" startPc="268438588"/>
+        <entry endPc="268438738" name="y" stackId="8" startPc="268438588"/>
+        <entry arg="true" endPc="268438992" name="dc" stackId="1" startPc="268438740"/>
+        <entry endPc="268438991" name="radius" stackId="2" startPc="268438743"/>
+        <entry arg="true" endPc="268439271" name="dc" stackId="1" startPc="268438993"/>
+        <entry endPc="268439270" name="stats" stackId="2" startPc="268438996"/>
+        <entry endPc="268439270" name="battery" stackId="3" startPc="268438996"/>
+        <entry endPc="268439270" name="batteryColor" stackId="4" startPc="268438996"/>
+        <entry endPc="268439270" name="battX" stackId="5" startPc="268438996"/>
+        <entry endPc="268439270" name="battY" stackId="6" startPc="268438996"/>
+        <entry endPc="268439270" name="battWidth" stackId="7" startPc="268438996"/>
+        <entry endPc="268439270" name="battHeight" stackId="8" startPc="268438996"/>
+        <entry endPc="268439270" name="fillWidth" stackId="9" startPc="268438996"/>
+        <entry arg="true" endPc="268439367" name="angleDeg" stackId="1" startPc="268439272"/>
+        <entry arg="true" endPc="268439367" name="radius" stackId="2" startPc="268439272"/>
+        <entry endPc="268439367" name="angleRad" stackId="3" startPc="268439275"/>
+        <entry endPc="268439367" name="x" stackId="4" startPc="268439275"/>
+        <entry endPc="268439367" name="y" stackId="5" startPc="268439275"/>
+        <entry arg="true" endPc="268439610" name="dc" stackId="1" startPc="268439368"/>
+        <entry arg="true" endPc="268439610" name="angleDeg" stackId="2" startPc="268439368"/>
+        <entry arg="true" endPc="268439610" name="radius" stackId="3" startPc="268439368"/>
+        <entry arg="true" endPc="268439610" name="value" stackId="4" startPc="268439368"/>
+        <entry arg="true" endPc="268439610" name="color" stackId="5" startPc="268439368"/>
+        <entry endPc="268439609" name="pos" stackId="6" startPc="268439371"/>
+        <entry endPc="268439609" name="x" stackId="7" startPc="268439371"/>
+        <entry endPc="268439609" name="y" stackId="8" startPc="268439371"/>
+        <entry endPc="268439665" name="info" stackId="1" startPc="268439614"/>
+        <entry arg="true" endPc="268439761" name="dc" stackId="1" startPc="268439695"/>
+        <entry arg="true" endPc="268439973" name="dc" stackId="1" startPc="268439762"/>
+        <entry endPc="268439972" name="now" stackId="2" startPc="268439765"/>
+        <entry endPc="268439972" name="info" stackId="3" startPc="268439765"/>
+        <entry endPc="268439972" name="dayNames" stackId="4" startPc="268439765"/>
+        <entry endPc="268439972" name="monthNames" stackId="5" startPc="268439765"/>
+        <entry endPc="268439972" name="dayIndex" stackId="6" startPc="268439765"/>
+        <entry endPc="268439972" name="dayOfWeek" stackId="7" startPc="268439765"/>
+        <entry endPc="268439972" name="monthIndex" stackId="8" startPc="268439765"/>
+        <entry endPc="268439972" name="monthStr" stackId="9" startPc="268439765"/>
+        <entry endPc="268439972" name="dateString" stackId="10" startPc="268439765"/>
+        <entry arg="true" endPc="268439986" name="dc" stackId="1" startPc="268439974"/>
+    </localVars>
+    <deviceInfo deviceVersion="8fc30743a4191ec19bcafa28e3ffcc2b5a958a17" partNumber="006-B3703-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/VenuWatchFaceApp" offset="125" parentId="globals" symbolId="VenuWatchFaceApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="196" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/VenuWatchFaceView" offset="249" parentId="globals" symbolId="VenuWatchFaceView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="554" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="589" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="624" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="VenuWatchFaceApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="getApp" startPc="268435472">
+            <documentation><![CDATA[<div class="description"> Return the app instance<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="Rez" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="VenuWatchFaceView" startPc="268435513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435527" name="onStart" parent="VenuWatchFaceApp" startPc="268435525">
+            <param id="state"/>
+            <documentation><![CDATA[<div class="description"> Called when the app is started<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435555" name="getInitialView" parent="VenuWatchFaceApp" startPc="268435528">
+            <documentation><![CDATA[<div class="description"> Called when the application starts<br/> <div class="returns">Returns  The initial view for the app</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435570" name="initialize" parent="VenuWatchFaceApp" startPc="268435556">
+            <documentation><![CDATA[<div class="description"> Constructor<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435573" name="onStop" parent="VenuWatchFaceApp" startPc="268435571">
+            <param id="state"/>
+            <documentation><![CDATA[<div class="description"> Called when the app is about to stop<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435765" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHeartMetric&gt;" parent="VenuWatchFaceView" startPc="268435574">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Heart Rate metric with heart icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268435984" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getStress&gt;" parent="VenuWatchFaceView" startPc="268435766">
+            <documentation><![CDATA[<div class="description"> Get current stress level (Note: Garmin measures stress periodically, not real-time)<br/> <div class="returns">Returns  Stress level as string (0-100)</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436275" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawTime&gt;" parent="VenuWatchFaceView" startPc="268435985">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Draw the current time (centered, smaller font)<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436436" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawFloorsMetric&gt;" parent="VenuWatchFaceView" startPc="268436276">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Floors metric with stairs icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436607" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getBodyBattery&gt;" parent="VenuWatchFaceView" startPc="268436437">
+            <documentation><![CDATA[<div class="description"> Get body battery percentage<br/> <div class="returns">Returns  Body battery as string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268436876" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getHeartRate&gt;" parent="VenuWatchFaceView" startPc="268436608">
+            <documentation><![CDATA[<div class="description"> Get current heart rate<br/> <div class="returns">Returns  Heart rate as string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437040" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getActiveMinutes&gt;" parent="VenuWatchFaceView" startPc="268436877">
+            <documentation><![CDATA[<div class="description"> Get active minutes for today<br/> <div class="returns">Returns  Active minutes as string with "m" suffix</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437106" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getFloors&gt;" parent="VenuWatchFaceView" startPc="268437041">
+            <documentation><![CDATA[<div class="description"> Get floors/stairs climbed today<br/> <div class="returns">Returns  Floors as string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437204" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getSteps&gt;" parent="VenuWatchFaceView" startPc="268437107">
+            <documentation><![CDATA[<div class="description"> Get steps count for today<br/> <div class="returns">Returns  Steps as formatted string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437641" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawCaloriesMetric&gt;" parent="VenuWatchFaceView" startPc="268437205">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Calories metric with fire icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437899" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawActiveMinutesMetric&gt;" parent="VenuWatchFaceView" startPc="268437642">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Active Minutes metric with running person icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438090" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getDistance&gt;" parent="VenuWatchFaceView" startPc="268437900">
+            <documentation><![CDATA[<div class="description"> Get distance walked in kilometers<br/> Tries native Garmin distance first, falls back to steps-based calculation<br/> <div class="returns">Returns  Distance as formatted string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438104" name="onExitSleep" parent="VenuWatchFaceView" startPc="268438091">
+            <documentation><![CDATA[<div class="description"> Called when exiting sleep mode<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438317" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDistanceMetric&gt;" parent="VenuWatchFaceView" startPc="268438105">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Distance metric with location pin icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438523" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStressMetric&gt;" parent="VenuWatchFaceView" startPc="268438318">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Stress metric with brain/wave icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438584" name="onLayout" parent="VenuWatchFaceView" startPc="268438524">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Called when the layout is loaded<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438739" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawStepsMetric&gt;" parent="VenuWatchFaceView" startPc="268438585">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Steps metric with footprint icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268438992" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawHealthMetrics&gt;" parent="VenuWatchFaceView" startPc="268438740">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Draw all health metrics in a circular layout around the edge<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439271" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDeviceBattery&gt;" parent="VenuWatchFaceView" startPc="268438993">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Draw device battery at top of screen<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439367" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getPosition&gt;" parent="VenuWatchFaceView" startPc="268439272">
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <documentation><![CDATA[<div class="description"> Get position from angle<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439610" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawBatteryMetric&gt;" parent="VenuWatchFaceView" startPc="268439368">
+            <param id="dc"/>
+            <param id="angleDeg"/>
+            <param id="radius"/>
+            <param id="value"/>
+            <param id="color"/>
+            <documentation><![CDATA[<div class="description"> Draw Body Battery metric with lightning bolt icon<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439665" name="&lt;globals/VenuWatchFaceView/&lt;&gt;getCalories&gt;" parent="VenuWatchFaceView" startPc="268439611">
+            <documentation><![CDATA[<div class="description"> Get calories burned today<br/> <div class="returns">Returns  Calories as formatted string</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439679" name="onEnterSleep" parent="VenuWatchFaceView" startPc="268439666">
+            <documentation><![CDATA[<div class="description"> Called when entering sleep mode<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439694" name="initialize" parent="VenuWatchFaceView" startPc="268439680">
+            <documentation><![CDATA[<div class="description"> Constructor<br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439761" name="onUpdate" parent="VenuWatchFaceView" startPc="268439695">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Called when the watch face needs to be updated<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268439973" name="&lt;globals/VenuWatchFaceView/&lt;&gt;drawDate&gt;" parent="VenuWatchFaceView" startPc="268439762">
+            <param id="dc"/>
+            <documentation><![CDATA[<div class="description"> Draw the date and day of week<br/> <div class="param"> dc Device context</div><br/></div>]]></documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439986" name="WatchFace" parent="Layouts" startPc="268439974">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

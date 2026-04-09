@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawables>
+    <!-- Launcher icon for the watch face (60x60 pixels) -->
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+</drawables>
+
